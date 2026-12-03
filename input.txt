@@ -1,0 +1,11 @@
+
+int main(){
+
+    int a = 10;
+    int b = 20;
+    int c = a + b;
+    int 1ab = a;
+    float d = 2.0.3;
+    "hello";
+    return 0;
+}
